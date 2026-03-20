@@ -55,8 +55,14 @@ export default function App() {
     })
   }
 
+  const routerBasename = (() => {
+    const baseUrl = import.meta.env.BASE_URL || '/'
+    // react-router expects basename without a trailing slash (except when it is exactly '/')
+    return baseUrl !== '/' ? baseUrl.replace(/\/$/, '') : '/'
+  })()
+
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={routerBasename}>
       <div className="sp-app">
         <header className="sp-header">
           <div className="sp-brand" aria-label="SpennX">
