@@ -1,3 +1,19 @@
+# SpennX Frontend Prototype
+
+Simple frontend prototype for SpennX 2.0.
+
+## Features
+- Dashboard
+- Wallet balances
+- Send money flow
+
+## Tech
+- React + Vite
+
+## Run locally
+npm install
+npm run dev
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
